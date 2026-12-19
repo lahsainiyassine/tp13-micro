@@ -53,9 +53,3 @@ demo/
 
 ### 4. Exécution des opérations SOAP CRUD (`createCompte`, `getComptes`, `getCompteById`, `deleteCompte`)
 ![Opérations SOAP CRUD BanqueWS](docs/screenshots/04-soap-crud-operations.png)
-
-## Capture d'écran d'exécution
-
-Commande exécutée : `.\mvnw.cmd test`
-
-![Capture d'exécution - tp13-micro](screenshots/execution.png)
